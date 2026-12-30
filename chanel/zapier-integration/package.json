@@ -1,0 +1,16 @@
+{
+  "name": "secret-santa-zapier",
+  "version": "1.0.0",
+  "description": "Zapier integration for Secret Santa — create events, add participants, assign gift pairs, and reveal assignments.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --testTimeout 10000"
+  },
+  "dependencies": {
+    "zapier-platform-core": "15.x"
+  },
+  "devDependencies": {
+    "jest": "29.x"
+  },
+  "private": true
+}
